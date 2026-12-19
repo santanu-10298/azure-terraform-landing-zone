@@ -1,0 +1,16 @@
+location                 = "centralindia"
+environment              = "dev"
+workload                 = "platform"
+owner                    = "cloud-platform-team"
+cost_center              = "CC-1001"
+vnet_cidr                = "10.10.0.0/16"
+app_subnet_cidr          = "10.10.1.0/24"
+data_subnet_cidr         = "10.10.2.0/24"
+storage_account_name     = "stplatdevci01"
+storage_replication_type = "LRS"
+key_vault_name           = "kv-plat-dev-ci-01"
+log_retention_days       = 30
+purge_protection_enabled = false
+vm_size                  = "Standard_B2s"
+deploy_sample_vm         = false
+ssh_public_key           = ""
